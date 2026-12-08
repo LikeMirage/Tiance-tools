@@ -10,7 +10,351 @@
     "results": {
       "type": "array",
       "items": {
-        "type": "object"
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "frame_id": {
+            "type": "string"
+          },
+          "frame_url": {
+            "type": "string"
+          },
+          "frame_title": {
+            "type": "string"
+          },
+          "frame_depth": {
+            "type": "integer"
+          },
+          "frame_count": {
+            "type": "integer"
+          },
+          "frames_truncated": {
+            "type": "boolean"
+          },
+          "frames": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "frame_id": {
+                  "type": "string"
+                },
+                "parent_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "depth": {
+                  "type": "integer"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "length": {
+                  "type": "integer"
+                },
+                "elements": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                },
+                "next_text_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "next_control_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          },
+          "frame_count_total": {
+            "type": "integer"
+          },
+          "scope_used": {
+            "enum": [
+              "dialog",
+              "main",
+              "article",
+              "regions",
+              "page"
+            ]
+          },
+          "region_count": {
+            "type": "integer"
+          },
+          "url_key": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "length": {
+            "type": "integer"
+          },
+          "next_offset": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "next_text_offset": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "next_control_offset": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "next_offset_by_frame": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            }
+          },
+          "elements": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "frame_id": {
+                  "type": "string"
+                },
+                "row": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "actions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "href": {
+                  "type": "string"
+                },
+                "value_preview": {
+                  "type": "string"
+                },
+                "value_length": {
+                  "type": "integer"
+                },
+                "selected_label": {
+                  "type": "string"
+                },
+                "option_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "more_rows": {
+                  "type": "boolean"
+                },
+                "checked": {
+                  "type": "boolean"
+                },
+                "multiple": {
+                  "type": "boolean"
+                },
+                "accept": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "matches": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "frame_id": {
+                  "type": "string"
+                },
+                "frame_url": {
+                  "type": "string"
+                },
+                "frame_title": {
+                  "type": "string"
+                },
+                "offset": {
+                  "type": "integer"
+                },
+                "snippet": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "matched": {
+            "type": "boolean"
+          },
+          "matched_frames": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "clicked": {
+            "type": "boolean"
+          },
+          "filled": {
+            "type": "boolean"
+          },
+          "value_matches": {
+            "type": "boolean"
+          },
+          "value_preview": {
+            "type": "string"
+          },
+          "value_length": {
+            "type": "integer"
+          },
+          "checked": {
+            "type": "boolean"
+          },
+          "changed": {
+            "type": "boolean"
+          },
+          "moved": {
+            "type": "number"
+          },
+          "scroll_y": {
+            "type": "number"
+          },
+          "at_top": {
+            "type": "boolean"
+          },
+          "at_bottom": {
+            "type": "boolean"
+          },
+          "before": {
+            "type": "object"
+          },
+          "after": {
+            "type": "object"
+          },
+          "navigation_changed": {
+            "type": "boolean"
+          },
+          "target_changed": {
+            "type": "boolean"
+          },
+          "hover_point": {
+            "type": "object"
+          },
+          "uploaded": {
+            "type": "boolean"
+          },
+          "file_count": {
+            "type": "integer"
+          },
+          "file_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "verified": {
+            "type": "boolean"
+          },
+          "code": {
+            "type": "string"
+          },
+          "error": {
+            "type": "string"
+          },
+          "downloads": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": "string"
+                },
+                "completedAt": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "target_name_matched": {
+            "type": "boolean"
+          },
+          "unavailable_frames": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "frame_id": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "depth": {
+                  "type": "integer"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "code": {
+                  "type": "string"
+                },
+                "error": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "additionalProperties": true
       }
     },
     "failed_step": {
